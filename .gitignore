@@ -1,0 +1,6 @@
+db.local.php
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
